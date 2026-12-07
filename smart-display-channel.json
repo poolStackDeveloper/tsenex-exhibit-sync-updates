@@ -1,6 +1,7 @@
 {
-  "tag": "smart-v2.1.23",
-  "zip": "https://github.com/poolStackDeveloper/tsenex-exhibit-sync-updates/releases/download/smart-v2.1.23/TSENEX-Smart-Display-Setup.zip",
-  "release": "https://github.com/poolStackDeveloper/tsenex-exhibit-sync-updates/releases/tag/smart-v2.1.23",
-  "version": "2.1.23"
+  "release": "https://github.com/poolStackDeveloper/tsenex-exhibit-sync-updates/releases/tag/smart-v2.1.24",
+  "zipSize": 172029116,
+  "zip": "https://github.com/poolStackDeveloper/tsenex-exhibit-sync-updates/releases/download/smart-v2.1.24/TSENEX-Smart-Display-Setup.zip",
+  "version": "2.1.24",
+  "tag": "smart-v2.1.24"
 }
